@@ -115,7 +115,8 @@ summary {
 .highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sc, .highlight .sd, .highlight .se, .highlight .sh, .highlight .si, .highlight .sr, .highlight .ss, .highlight .sx { color: #a5d6ff; }
 .highlight .m, .highlight .mf, .highlight .mh, .highlight .mi, .highlight .mo, .highlight .il { color: #79c0ff; }
 .highlight .nf, .highlight .fm { color: #d2a8ff; }
-.highlight .nc, .highlight .nn { color: #ffa657; }
+.highlight .nc { color: #ffa657; }
+.highlight .nn { color: inherit; }
 .highlight .nb, .highlight .bp { color: #79c0ff; }
 .highlight .na, .highlight .nv, .highlight .vc, .highlight .vg, .highlight .vi { color: #e6edf3; }
 .highlight .nt { color: #7ee787; }
