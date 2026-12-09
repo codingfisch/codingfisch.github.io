@@ -167,6 +167,7 @@ summary {
 /* Prevent wide tables, code blocks, and display math from overflowing on mobile */
 .post-content table {
   display: block;
+  width: max-content;
   overflow-x: auto;
   max-width: 100%;
 }
